@@ -1,0 +1,59 @@
+body{
+   
+    /* overflow-x: hidden; */
+    background-color: antiquewhite;
+}
+
+/*.navbar..........*/
+.nav-link{
+    color: white;
+}
+.btn{
+    background-color: cyan;
+}
+/*......images.........*/
+
+.slide{
+    height: 600px;
+    
+}
+/* description part............... */
+.img{
+    width: 100%;
+    height: 400px;
+}
+/* order part.................. */
+h1{
+    color: goldenrod;
+    text-decoration: underline;
+}
+.package{
+    padding-left: 3rem;
+}
+.package1{
+    list-style-type:square;
+    color: green;
+    padding-left: 3rem;
+}
+/* back-to-top.............. */
+.back-top{
+    background-color: #37475a;
+}
+.back-top1{
+    
+    color: white;
+    height: 20px;
+}
+/* footer....................... */
+.foot1{
+    color: white;
+    text-decoration: none;
+}
+.foot{
+ background-color: #131A22;
+}
+/* icons................. */
+.icons1{
+    
+    height: 20px;
+}
